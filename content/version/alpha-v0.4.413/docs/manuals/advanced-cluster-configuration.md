@@ -44,7 +44,7 @@ By default, these scripts will use the latest version of Oakestra from the lates
 
 E.g.
 ```bash
-oak install root alpha-v0.4.411 #this installs the alpha-v0.4.411 of oakestra root
+oak install root alpha-v0.4.412 #this installs the alpha-v0.4.412 of oakestra root
 ```
 
 {{< callout context="danger" title="Watch out!" icon="outline/alert-octagon" >}}
