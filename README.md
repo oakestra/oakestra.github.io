@@ -7,9 +7,10 @@ This project includes ready-to-use development environments for DevContainer and
 
 ## Dependencies
 
-In order to build the webside you need to install:
-- [`npm`](https://nodejs.org/en/download/package-manager)
-- [`golang`](https://go.dev/doc/install)
+In order to build the website you need to install:
+- [Node.js](https://nodejs.org/en/download) 24, see `.nvmrc`
+- [Hugo extended](https://gohugo.io/installation/) v0.167.0
+- [Dart Sass](https://github.com/sass/dart-sass/releases) v1.105.1
 
 then you can install all the project dependencies using
 
@@ -63,12 +64,12 @@ This project supports multiple development environments:
 ### DevContainer (Recommended)
 - Open in VS Code with Dev Containers extension
 - Configuration: `.devcontainer/devcontainer.json`
-- Hugo version: **v0.152.2**
+- Hugo version: **v0.167.0**
 
 ### CodeSandbox
 - Open at: `https://codesandbox.io/p/github/oakestra/documentation`
 - Configuration: `.codesandbox/tasks.json`
-- Hugo version: **v0.152.2** (installed automatically on setup)
+- Hugo version: **v0.167.0** (installed automatically on setup)
 
 ## Weights Explained
 
@@ -110,7 +111,7 @@ The following example helps you to visualize how we use weights:
                 - 📄 ...
     - 📁 Debugging                    | 00 03 10 00 00 00
     - ...
-- 📁 Contributng Guide                | 00 04 00 00 00 00
+- 📁 Contributing Guide               | 00 04 00 00 00 00
 - 📁 Reference                        | 00 05 00 00 00 00
 ```
 We are working with a maximum document/tree depth of 6
@@ -127,5 +128,5 @@ The first 2 digits are for the documentation version:
 
 The latest docs should have the lowest index
 
-<!-- I was not able to reprocude this: -->
+<!-- I was not able to reproduce this: -->
 <!--The weight should not start with a 0 otherwise errors occur (octal interpretation).-->
