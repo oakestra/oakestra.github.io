@@ -94,8 +94,7 @@ Then, follow the installation instructions from scratch.
 {{< /tab >}}
 {{< tab "current version >=0.4.410" >}}
 
-You're currently on the latest version!
-Future versions will include an `oak update` command. Stay tuned.
+Use the regular install command for the latest Oakestra version
 
 {{< /tab >}}
 {{< /tabs >}}
