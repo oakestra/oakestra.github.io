@@ -9,6 +9,6 @@ if [ -z "$CLI_VERSION" ]; then
 fi
 
 BASE_URL="https://raw.githubusercontent.com/oakestra/oakestra-cli/refs/tags"
-DOWNLOAD_URL="$BASE_URL/$CLI_VERSION/oak_go_cli/install.sh"
+DOWNLOAD_URL="$BASE_URL/$CLI_VERSION/oak_cli/install.sh"
 
 curl -sfL $DOWNLOAD_URL | bash
