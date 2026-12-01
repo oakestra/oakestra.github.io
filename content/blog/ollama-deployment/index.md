@@ -4,7 +4,7 @@ description: "Oakestra for LLM and Agents deployment and scaling"
 summary: ""
 date: 2026-05-30T16:27:22+02:00
 lastmod: 2026-05-30T16:27:22+02:00
-draft: false
+draft: true
 weight: 50
 categories: [ai]
 tags: [ai, blog]
